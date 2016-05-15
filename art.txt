@@ -1,1 +1,1 @@
-pixel c8 r0 k0
+pixel c8 r0 k1
