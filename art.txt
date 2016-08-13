@@ -1,1 +1,1 @@
-pixel c20 r6 k1
+pixel c20 r6 k2
